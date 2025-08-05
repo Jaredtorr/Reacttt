@@ -1,0 +1,22 @@
+{
+  "alumnos": [
+     {
+      "matricula": "233345",
+      "nombre": "dalia",
+      "apP": "Montes",
+      "apM": "Grecia",
+      "correo": "233345@ids.upchiapas.edu.mx",
+      "numero": "9661154535",
+      "numTutor": "966445545"
+    },
+    {
+        "matricula": "233310",
+        "nombre": "juan",
+        "apP": "Mendez",
+        "apM": "Lopez",
+        "correo": "233310@ids.upchiapas.edu.mx",
+        "numero": "9661129825",
+        "numTutor": "9661129823"
+    }
+  ]
+}
